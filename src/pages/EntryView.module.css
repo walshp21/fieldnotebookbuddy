@@ -1,0 +1,266 @@
+.page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--page-pad) 60px;
+}
+
+.dateHeader {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 16px 0 4px;
+}
+
+.saveStatus {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-bottom: 16px;
+  min-height: 16px;
+}
+
+.notes {
+  width: 100%;
+  border: none;
+  background: transparent;
+  resize: none;
+  outline: none;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text-primary);
+  min-height: 220px;
+  display: block;
+}
+
+.notes::placeholder {
+  color: var(--text-tertiary);
+}
+
+.section {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+  margin-top: 28px;
+}
+
+.sectionTitle {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+}
+
+/* ── Shared add button (localities + photos) ────── */
+
+.addBtn {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 500;
+  min-height: 44px;
+  padding: 0 2px;
+  display: flex;
+  align-items: center;
+}
+
+.addBtn:active {
+  opacity: 0.6;
+}
+
+/* ── Locality list ──────────────────────────────── */
+
+.gpsError {
+  font-size: 13px;
+  color: #c0392b;
+  margin-bottom: 10px;
+}
+
+.localityList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.localityCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  min-height: 60px;
+  overflow: hidden;
+}
+
+.localityMain {
+  flex: 1;
+  padding: 12px 8px 12px 14px;
+  min-width: 0;
+}
+
+.localityLabel {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: block;
+  margin-bottom: 2px;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.localityCoords {
+  font-size: 13px;
+  color: var(--text-secondary);
+  display: block;
+  font-variant-numeric: tabular-nums;
+}
+
+.localityActions {
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+  border-left: 1px solid var(--border);
+}
+
+.gpsBtn {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent);
+  padding: 0 12px;
+  min-height: 60px;
+  white-space: nowrap;
+  border-right: 1px solid var(--border);
+}
+
+.gpsBtn:active {
+  background: var(--accent-light);
+}
+
+.gpsBtn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.localityDeleteBtn {
+  font-size: 14px;
+  color: var(--text-tertiary);
+  padding: 0 14px;
+  min-height: 60px;
+}
+
+.localityDeleteBtn:active {
+  color: #c0392b;
+  background: #fdf0ee;
+}
+
+/* ── Photo grid ─────────────────────────────────── */
+
+.photoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.thumb {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--border);
+}
+
+.thumbBtn {
+  width: 100%;
+  height: 100%;
+  display: block;
+  padding: 0;
+}
+
+.thumbBtn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.thumbBtn:active {
+  opacity: 0.8;
+}
+
+.thumbDelete {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 24px;
+  height: 24px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.thumbDelete:active {
+  background: rgba(192, 57, 43, 0.85);
+}
+
+/* ── Full-screen preview overlay ────────────────── */
+
+.previewOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.previewClose {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  color: #fff;
+  font-size: 20px;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+}
+
+.previewClose:active {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.previewImg {
+  max-width: 100%;
+  max-height: 100dvh;
+  object-fit: contain;
+}
+
+/* ── Entry-level delete ─────────────────────────── */
+
+.deleteBtn {
+  color: #c0392b;
+  font-size: 15px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.deleteBtn:active {
+  opacity: 0.7;
+}
+
+.notFound {
+  padding: 16px;
+  color: var(--text-secondary);
+}

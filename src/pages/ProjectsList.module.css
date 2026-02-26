@@ -1,0 +1,140 @@
+.page {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px var(--page-pad) 40px;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Card is a row containing the main button + options area */
+.cardWrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  min-height: 68px;
+  transition: border-color 0.1s;
+}
+
+.cardMain {
+  flex: 1;
+  padding: 14px 8px 14px 16px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.cardMain:active {
+  background: var(--accent-light);
+}
+
+.cardBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 3px;
+}
+
+.cardMeta {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.chevron {
+  color: var(--text-tertiary);
+  font-size: 22px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+/* Options toggle button */
+.optionsBtn {
+  color: var(--text-tertiary);
+  font-size: 18px;
+  padding: 0 14px;
+  letter-spacing: 0.05em;
+  border-left: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.optionsBtn:active {
+  background: var(--bg);
+}
+
+/* Inline action buttons shown when expanded */
+.cardActions {
+  display: flex;
+  align-items: center;
+  border-left: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.actionBtn {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent);
+  padding: 0 14px;
+  min-height: 68px;
+  border-right: 1px solid var(--border);
+}
+
+.actionBtn:active {
+  background: var(--accent-light);
+}
+
+.actionDelete {
+  color: #c0392b;
+}
+
+.actionDelete:active {
+  background: #fdf0ee;
+}
+
+.closeBtn {
+  color: var(--text-tertiary);
+  font-size: 16px;
+  padding: 0 14px;
+  min-height: 68px;
+}
+
+.closeBtn:active {
+  background: var(--bg);
+}
+
+/* Nav buttons (settings gear, + new) */
+.navBtn {
+  color: var(--accent);
+  font-size: 20px;
+  min-width: 36px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navBtn:active {
+  opacity: 0.6;
+}
+
+.empty {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-top: 80px;
+  font-size: 15px;
+}
